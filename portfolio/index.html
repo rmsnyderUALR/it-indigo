@@ -1,643 +1,616 @@
 <html>
-  <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
-    <title>Ryan Snyder - Portfolio</title>
-    <meta name="description" content="Portfolio of Ryan Snyder" />
-    <meta name="keywords" content="Portfolio, HTML, CSS, PHP ,JavaScript" />
-    <meta name="author" content="Ryan Snyder" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <!-- See https://www.w3schools.com/howto/howto_js_responsive_navbar_dropdown.asp-->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.1/dist/jquery.validate.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.1/dist/additional-methods.min.js"></script>
-  </head>
-  <body>
-    <div id="container">
-      <h1>Portfolio of Ryan Snyder</h1>
-      <div class="topnav" id="myTopnav">
-        <a
-          class="tablinks active"
-          onclick="openTab(event, 'Home')"
-          id="defaultOpen"
-          >Profile</a
-        >
-        <a class="tablinks" onclick="openTab(event, 'Resume')">Resume</a>
-        <a class="tablinks" onclick="openTab(event, 'Skills')">Skills</a>
-        <a class="tablinks" onclick="openTab(event, 'Education')">Education</a>
-        <a class="tablinks" onclick="openTab(event, 'CoverLetter')"
-          >Cover Letter</a
-        >
-        <a class="tablinks" onclick="openTab(event, 'Contact')">Contact</a>
-        <div class="dropdown">
-          <button class="dropbtn">
-            Work Examples
-            <i class="fa fa-caret-down"></i>
-          </button>
-          <div class="dropdown-content">
-            <a class="tablinks" onclick="openTab(event, 'WebProject')"
-              >Web Project</a
-            >
-            <a class="tablinks" onclick="openTab(event, 'Database')"
-              >Database</a
-            >
-            <a class="tablinks" onclick="openTab(event, 'Programming')"
-              >Programming</a
-            >
-            <a class="tablinks" onclick="openTab(event, 'Capstone')"
-              >Capstone</a
-            >
-          </div>
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <title>Ryan Snyder - Portfolio</title>
+  <meta name="description" content="Portfolio of Ryan Snyder" />
+  <meta name="keywords" content="Portfolio, HTML, CSS, PHP ,JavaScript" />
+  <meta name="author" content="Ryan Snyder" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <!-- See https://www.w3schools.com/howto/howto_js_responsive_navbar_dropdown.asp-->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.1/dist/jquery.validate.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.1/dist/additional-methods.min.js"></script>
+</head>
+
+<body>
+  <div id="container">
+    <h1>Portfolio of Ryan Snyder</h1>
+    <div class="topnav" id="myTopnav">
+      <a class="tablinks active" onclick="openTab(event, 'Home')" id="defaultOpen">Profile</a>
+      <a class="tablinks" onclick="openTab(event, 'Resume')">Resume</a>
+      <a class="tablinks" onclick="openTab(event, 'Skills')">Skills</a>
+      <a class="tablinks" onclick="openTab(event, 'Education')">Education</a>
+      <a class="tablinks" onclick="openTab(event, 'CoverLetter')">Cover Letter</a>
+      <a class="tablinks" onclick="openTab(event, 'Contact')">Contact</a>
+      <div class="dropdown">
+        <button class="dropbtn">
+          Work Examples
+          <i class="fa fa-caret-down"></i>
+        </button>
+        <div class="dropdown-content">
+          <a class="tablinks" onclick="openTab(event, 'WebProject')">Web Project</a>
+          <a class="tablinks" onclick="openTab(event, 'Database')">Database</a>
+          <a class="tablinks" onclick="openTab(event, 'Programming')">Programming</a>
+          <a class="tablinks" onclick="openTab(event, 'Capstone')">Capstone</a>
         </div>
-        <a
-          href="javascript:void(0);"
-          style="font-size: 15px"
-          class="icon"
-          onclick="myFunction()"
-          >☰</a
-        >
+      </div>
+      <a href="javascript:void(0);" style="font-size: 15px" class="icon" onclick="myFunction()">☰</a>
+    </div>
+
+    <!-- Begin Home Section -->
+    <div id="Home" class="tabcontent" style="display: block">
+      <h2>Profile</h2>
+      <p>
+        <img class="img-style-1" src="assets/img/selfie.jpg" />Employee with 9
+        years of experience in the food industry who brings enthusiasm,
+        dedication, and a strong work ethic. Understands how to communicate
+        effectively. Completes work while prioritizing efficiency and safety.
+        Works well with others and likes to develop good employee relations.
+      </p>
+
+      <p>
+        Possesses a broad knowledge in the use of HTML, CSS, and JS to design,
+        update, and maintain websites for an increase in traffic to the
+        busiuness.
+      </p>
+
+      <p>
+        Currently working as a line cook at Rex's Restaurant in the SoMa area
+        of downtown Little Rock. Currently attending UALR in my senior year in
+        pursuit of a B.A. in Web Design & Development. Interested in freelance
+        web development as well as joining an established team.
+      </p>
+    </div>
+
+    <!-- Begin Skills Section -->
+    <div id="Skills" class="tabcontent" style="display: none">
+      <h2>Written Skills</h2>
+      <h3>Mythology - Final Essay</h3>
+      <p>
+        This is the final essay for my Mythology class taught by Frank Thurmund in my first semester attending UALR. In
+        the essay I discuss Norse mythology and ponder about the nine realms depicted in said mythology. This showcases
+        my writing skills when I first returned to college after a multi-year long break.
+      </p>
+      <a href="content/writing-1/Mythology Final Essay.pdf" target="_blank">View PDF</a>
+
+      <h3>Web Design - History of Faker</h3>
+      <p>
+        This is research I did on the popular esports player Lee Sang-hyeok, or Faker. This research was used for a
+        website assignment in Professor Kevin Cates' Web Design course. This showcases the most recent example of my
+        writing and the topic is one that I am very passionate about.
+      </p>
+      <a href="content/writing-2/History of Faker.docx.pdf" target="_blank">View PDF</a>
+      <br />
+      <br />
+      <hr />
+      <h2>Soft Skills</h2>
+      <h3>Blog Posts</h3>
+
+      <h3>Memo Reflection: Personality, Conflict Style, and Teamwork</h3>
+      <p>
+        In this memo, I will reflect on the results I received from the 16
+        Personalities and TKI assessments we took with Professor Sarah
+        Clements. These assessments evaluated my personality in the workplace
+        and my conflict resolution skills and provided me with some
+        interesting results.
+      </p>
+      <a href="content/soft-skills-1/Memo Reflection_ Personality, Conflict Style, and Teamwork.pdf"
+        target="_blank">View PDF</a>
+
+      <h3>Exploring Organizational Culture Through Company Websites</h3>
+      <p>
+        I chose to analyze Bose and Sennheiser, two popular brands in the
+        audio industry. They sell products like headphones, microphones,
+        speakers, etc. I chose these because I have a pair of Sennheiser
+        headphones and they have held up for quite a while. They were
+        expensive so I am glad they seem to be worth the money.
+      </p>
+      <a href="content/soft-skills-2/Exploring Organizational Culture Through Company Websites.pdf" target="_blank">View
+        PDF</a>
+    </div>
+
+    <!-- Begin Education Section -->
+    <div id="Education" class="tabcontent" style="display: none">
+      <h2>Education</h2>
+      <h3>Bachelor of Arts in Web Design & Development</h3>
+      <div itemscope="" itemtype="http://schema.org/EducationalOrganization">
+        <span itemprop="name">University of Arkansas, Little Rock</span> -
+        <a itemprop="url" href="https://www.ualr.edu/" title="UALR">www.ualr.edu</a><br />
+        <span itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+          <span itemprop="streetAddress">2801 S University Ave</span>,
+          <span itemprop="addressLocality">Little Rock</span>,
+          <span itemprop="addressRegion">AR</span>
+          <span itemprop="postalCode">72204</span>
+          <span itemprop="addressCountry">U.S.A.</span>
+        </span>
+      </div>
+      <br />
+
+      <h3>Associates in General Studies</h3>
+      <div itemscope="" itemtype="http://schema.org/EducationalOrganization">
+        <span itemprop="name">Arkansas Tech University</span> -
+        <a itemprop="url" href="https://www.atu.edu/" title="Arkansas Tech University">www.atu.edu</a><br />
+        <span itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+          <span itemprop="streetAddress">215 W O St</span>,
+          <span itemprop="addressLocality">Russellville</span>,
+          <span itemprop="addressRegion">AR</span>
+          <span itemprop="postalCode">72801</span>
+          <span itemprop="addressCountry">U.S.A.</span>
+        </span>
       </div>
 
-      <!-- Begin Home Section -->
-      <div id="Home" class="tabcontent" style="display: block">
-        <h2>Profile</h2>
-        <p>
-          <img class="img-style-1" src="assets/img/selfie.jpg" />Employee with 9
-          years of experience in the food industry who brings enthusiasm,
-          dedication, and a strong work ethic. Understands how to communicate
-          effectively. Completes work while prioritizing efficiency and safety.
-          Works well with others and likes to develop good employee relations.
-        </p>
+      <h2>Course Descriptions - Web Design and Development Degree</h2>
 
-        <p>
-          Possesses a broad knowledge in the use of HTML, CSS, and JS to design,
-          update, and maintain websites for an increase in traffic to the
-          busiuness.
-        </p>
+      <strong>IFSC 1105 - First Year Experience for Computing Majors</strong>
+      <p class="shift">
+        This course builds a foundation for first-year and transfer students
+        interested in the majors and options offered in computer science and
+        information science. The student’s interests may be in software
+        development, web design, cybersecurity, e- commerce, machine learning,
+        data science, Virtual/Augmented Reality, or any of the other lucrative
+        sub- disciplines of the computing sciences. This course also
+        introduces available resources and develops personal skills essential
+        to life-long success through learning experiences and academic
+        development both inside and outside of the classroom. Class sessions
+        and assignments will foster problem-solving, team building,
+        communication, and ethical and professional conduct. A
+        service-learning project is required.
+      </p>
 
-        <p>
-          Currently working as a line cook at Rex's Restaurant in the SoMa area
-          of downtown Little Rock. Currently attending UALR in my senior year in
-          pursuit of a B.A. in Web Design & Development. Interested in freelance
-          web development as well as joining an established team.
-        </p>
-      </div>
+      <strong>IFSC 1310 - Web Technologies (HTML/CSS/Javascript)</strong>
+      <p class="shift">
+        This course is an introduction to client-side technologies and
+        standards-based web development. The course will cover the critical
+        components of any website. Core components include Structure, Content,
+        Presentation, and Behavior with particular attention paid to the
+        design of a website.
+      </p>
 
-      <!-- Begin Skills Section -->
-      <div id="Skills" class="tabcontent" style="display: none">
-        <h2>Written Skills</h2>
-        <h3>Mythology - Final Essay</h3>
-        <p>
-            This is the final essay for my Mythology class taught by Frank Thurmund in my first semester attending UALR. In the essay I discuss Norse mythology and ponder about the nine realms depicted in said mythology. This showcases my writing skills when I first returned to college after a multi-year long break.
-        </p>
-        <a href="content/writing-1/Mythology Final Essay.pdf" target="_blank">View PDF</a>
+      <strong>ARST 1310 - Basic Drawing</strong>
+      <p class="shift">
+        A drawing course with a focus on building foundational technical
+        skills and thought processes associated with the practice of drawing.
+        Emphasis is placed on drawing from observation. Topics to be covered
+        include line, value, the representation of light on form, mark-making,
+        composition, and perspective.
+      </p>
 
-        <h3>Web Design - History of Faker</h3>
-        <p>
-          This is research I did on the popular esports player Lee Sang-hyeok, or Faker. This research was used for a website assignment in Professor Kevin Cates' Web Design course. This showcases the most recent example of my writing and the topic is one that I am very passionate about.
-        </p>
-        <a href="content/writing-2/History of Faker.docx.pdf" target="_blank">View PDF</a>
-        <h2>Soft Skills</h2>
-        <h3>Blog Posts</h3>
-        
-        <h3>Memo Reflection: Personality, Conflict Style, and Teamwork</h3>
-        <p>
-          In this memo, I will reflect on the results I received from the 16
-          Personalities and TKI assessments we took with Professor Sarah
-          Clements. These assessments evaluated my personality in the workplace
-          and my conflict resolution skills and provided me with some
-          interesting results.
-        </p>
-        <a href="content/soft-skills-1/Memo Reflection_ Personality, Conflict Style, and Teamwork.pdf" target="_blank">View PDF</a>
+      <strong>ARST 1315 - Two-Dimensional Design</strong>
+      <p class="shift">
+        Introduction to concepts of design in visual art. Emphasis on
+        two-dimensional forms. Recommended for non-art majors who want to take
+        some studio art courses.
+      </p>
 
-        <h3>Exploring Organizational Culture Through Company Websites</h3>
-        <p>
-          I chose to analyze Bose and Sennheiser, two popular brands in the
-          audio industry. They sell products like headphones, microphones,
-          speakers, etc. I chose these because I have a pair of Sennheiser
-          headphones and they have held up for quite a while. They were
-          expensive so I am glad they seem to be worth the money.
-        </p>
-        <a href="content/soft-skills-2/Exploring Organizational Culture Through Company Websites.pdf" target="_blank">View PDF</a>
-      </div>
+      <strong>ARST 2318 - Computer Applications in Art</strong>
+      <p class="shift">
+        Problems in design utilizing computer technologies for the visual
+        artist with an emphasis on proficiency in computer applications,
+        design and computer-aided imagery.
+      </p>
 
-      <!-- Begin Education Section -->
-      <div id="Education" class="tabcontent" style="display: none">
-        <h2>Education</h2>
-        <h3>Bachelor of Arts in Web Design & Development</h3>
-        <div itemscope="" itemtype="http://schema.org/EducationalOrganization">
-          <span itemprop="name">University of Arkansas, Little Rock</span> -
-          <a itemprop="url" href="https://www.ualr.edu/" title="UALR"
-            >www.ualr.edu</a
-          ><br />
-          <span
-            itemprop="address"
-            itemscope=""
-            itemtype="http://schema.org/PostalAddress"
-          >
-            <span itemprop="streetAddress">2801 S University Ave</span>,
+      <strong>MCOM 2300 - Introduction to Media Production</strong>
+      <p class="shift">
+        Required in Media Design and Production sequence. Fundamentals of
+        audio control-room procedures, audio recording and editing, single
+        camera field production, and video editing. Emphasis on proper use and
+        handling of equipment. Minimal exposure to video study practices.
+      </p>
+
+      <strong>RHET 3326 - Technical Writing</strong>
+      <p class="shift">
+        Intensive instruction in the theory and practice of technical
+        communication. Emphasis on understanding audience, establishing a
+        clear purpose, using technology, acquiring a sense of the profession,
+        and developing strategies for successfully producing individual and
+        collaborative documents. Practice writing genres such as reports,
+        instructions, descriptions, specifications, and proposals.
+      </p>
+
+      <strong>ITEC 3610 - Intro to Information Technology &amp; Application</strong>
+      <p class="shift">
+        The first semester of the Information Technology program contains
+        instruction covering technical, business and soft skills. Upon
+        successful completion students will demonstrate mastery in the
+        following topics: Information Literacy / Discovery skills, Advanced
+        techniques for leveraging search engine functionality, Working with
+        cloud-based apps (Google Docs / Virtual Machines / Using VPNs),
+        Web-based publishing using WordPress and Wiki’s , Advanced topics in
+        Desktop publishing (Word/Powerpoint power user tips and tricks),
+        Advanced MS Excel / Google Spreadsheets, Introduction to programing
+        fundamentals (Visual Basic 38; JavaScript), Introduction to core web
+        technologies (HTML5 / CSS / Javascript), Search Engine Optimization
+        (SEO), Social Media Management, Entrepreneurship, and Interpersonal
+        Communication skills.
+      </p>
+
+      <strong>ITEC 3650 - Guided Application in IT &amp; Industry Process</strong>
+      <p class="shift">
+        The second semester of the program will continue to build on concepts
+        and skills acquired in the previous semester with a focus on advanced
+        problem solving techniques and team project work. The course will
+        cover advanced topics in web design and development including HTML5
+        API’s (geolocation, audio, video, data-schema), CSS3 media queries and
+        animation, google analytics, usability testing, designing for mobile
+        devices and an introduction to server-side technologies. Additional
+        topics include relational database concepts using MS Access and MySql,
+        project management, proposal writing, interviewing clients,
+        collaborative problem solving, team-based communication skills, and
+        conflict resolution. The semester culminates with an applied project
+        with real-world clients.
+      </p>
+
+      <strong>MCOM 3310 - Introduction to Web Principles and Design</strong>
+      <p class="shift">
+        This course will introduce students to web design and development from
+        the mass-communication perspective. It will serve as an introduction
+        to the World Wide Web, and basic web design techniques. The course
+        concentrates on history, social implications, navigation, authoring,
+        and basic validation and submission of information across the
+        Internet. In addition to theoretical and analytical foundations, the
+        primary technologies employed are HTML 4.x; SHTML; Cascading Style
+        Sheets; File Transfer Protocol; and Document Object Modeling.
+      </p>
+
+      <strong>MCOM 3390 - Non-Linear Editing I</strong>
+      <p class="shift">
+        The basics of non-linear editing and use of Adobe Premier software.
+      </p>
+
+      <strong>ARST 3340 - Intro to Graphic Design</strong>
+      <p class="shift">
+        Instruction in the aesthetic, creative, and technical aspects of
+        graphic design. Focus is given to the application of the elements of
+        art and the principles of design to graphic design solutions, as well
+        as effective use of typography.
+      </p>
+
+      <strong>ARST 3341 - Typography</strong>
+      <p class="shift">
+        An exploration of the art and practice of type as a tool for visual
+        communication; this course covers the history of typography, type
+        anatomy, terminology, and technical handling. Critical thinking and
+        problem solving skills will be encouraged with the practical
+        application of design principles.
+      </p>
+
+      <strong>IFSC 3342 - Mobile Web Design</strong>
+      <p class="shift">
+        This course will take an in-depth look at modem web technologies used
+        in the creation of standards-based websites for use on desktop and
+        mobile devices. We will evaluate and test many approaches in an effort
+        to establish maintainable workflows and create highly usable sites
+        using a “Mobile First” design philosophy. In addition, this course
+        will explore various tools for testing, versioning and distributing
+        project assets.
+      </p>
+
+      <strong>MCOM 4340 - Digital Graphics and Animation</strong>
+      <p class="shift">
+        This course is designed to encompass a basic understanding of design
+        elements of Adobe Photoshop and After Effects. Students will be
+        exposed to a variety of photographic challenges geared toward creative
+        problem solving and real-life experience in video production
+        presentation.
+      </p>
+
+      <strong>ARST 4348 - Web Design</strong>
+      <p class="shift">
+        oncentration on the wire framing and design of web site prototypes
+        along with development, implementation, and updating of web sites
+        utilizing compliant HTML and CSS code. Lectures, in-class
+        demonstrations, research, readings, and coursework educated the
+        students in a variety of structural and navigational approaches.
+        Emphasis is placed on site structure, interface design, design
+        aesthetics, and usability along with the use of industry-standard
+        computer applications.
+      </p>
+
+      <strong>MCOM 4385 - Advanced Web (CMS / Dreamweaver)</strong>
+      <p class="shift">
+        This course will serve as part two in a sequence of courses dealing
+        with mass communication and the World Wide Web. A specific
+        concentration in server communication and publishing corporate web
+        pages, as well as using basic programming logic combined with HTML.
+      </p>
+
+      <strong>RHET 4371 - Writing on the Web</strong>
+      <p class="shift">
+        Ability to compose effective technical writing and/or computer
+        competency. Introduction to basic web design and construction; course
+        emphasizes audience(s), purpose(s), and accessibility issues such as
+        web site navigation, multiple browsers, and ADA compliance. Dual
+        listed in the Graduate Catalog as RHET 5371.
+      </p>
+
+      <strong>RHET 4305 - Document Design</strong>
+      <p class="shift">
+        Study and practice of the use of visual elements in technical
+        communication. Emphasis on typography, page layout, data displays,
+        pictorial communication, and usability testing for both print and
+        online documents. Dual listed in the Graduate Catalog as RHET 5305.
+      </p>
+
+      <strong>RHET 4372 - Usability Testing and Design</strong>
+      <p class="shift">
+        An introduction to principles of user experience (UX) design,
+        usability, and usability testing in the context of new media. Topics
+        covered include interaction design, audience and requirements
+        analysis, prototyping, document aesthetics, and usability testing
+        procedures. Dual listed in the Graduate Catalog as RHET 5372.
+      </p>
+
+      <strong>ITEC 4610 - Project Development and Portfolio Defense</strong>
+      <p class="shift">
+        The three components are intertwined this semester. Under the
+        direction of an IT Minor Capstone Coordinator, student teams will work
+        with a private sector client to develop a quality IT solution to
+        address organizational needs. These projects typically have both a web
+        and database component requiring students to apply skills acquired in
+        previous semesters. This is accomplished in two phases. The first is
+        Project Planning and Portfolio Development, and includes problem
+        identification, needs assessment, and project planning. The second
+        phase, Project Completion and Portfolio Development, includes design,
+        testing, verification, and customer satisfaction. In addition to the
+        capstone project, students will create a web-based portfolio
+        showcasing skills acquired during the project.
+      </p>
+
+      <!-- End Education Section -->
+    </div>
+
+    <!-- Begin Resume Section -->
+    <div id="Resume" class="tabcontent" style="display: none">
+      <h2>Resume</h2>
+      <p>
+        You are welcome to download my resume in either
+        <a href="content/resume/Ryan's resume - General.docx">Microsoft Word</a> or
+        <a href="content/resume/Ryan's resume - General.pdf">PDF</a> format.
+      </p>
+      <h2>Career Summary</h2>
+      <p>
+        Employee with 9 years of experience in the food industry who brings enthusiasm, dedication, and a strong work
+        ethic. Understands how to communicate effectively. Completes work while prioritizing efficiency and safety.
+        Works well with others and likes to develop good employee relations.
+      </p>
+      <h2>Experience</h2>
+      <!-- Position #1 -->
+      <div itemscope="" itemtype="http://schema.org/Organization">
+        <p class="time">June 2026 - Present</p>
+        <h3><span itemprop="jobTitle">Line Cook</span></h3>
+        <h4>
+          <span itemprop="name">Rex’s Restaurant</span> -
+          <span itemprop="url"><a href="https://rexsrestaurant.com/">https://rexsrestaurant.com/</a></span><br />
+          <span itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+            <span itemprop="streetAddress">1501 Main Street</span>
             <span itemprop="addressLocality">Little Rock</span>,
             <span itemprop="addressRegion">AR</span>
-            <span itemprop="postalCode">72204</span>
-            <span itemprop="addressCountry">U.S.A.</span>
+            <span itemprop="postalCode">72202</span>
           </span>
-        </div>
-        <br />
+        </h4>
+        <p itemprop="description">
+          Performs line work for dinner and brunch services on all stations including garmo, broil, fry, grill, and wok
+          (saute). Maintains cleanliness of restaurant. Working to perfect consistency, timing, and plating of dishes.
+          Follows leadership of Chef Trevor, Chef Miles, & Sous Chef Erica.
+        </p>
+      </div>
+      <hr />
 
-        <h3>Associates in General Studies</h3>
-        <div itemscope="" itemtype="http://schema.org/EducationalOrganization">
-          <span itemprop="name">Arkansas Tech University</span> -
-          <a
-            itemprop="url"
-            href="https://www.atu.edu/"
-            title="Arkansas Tech University"
-            >www.atu.edu</a
-          ><br />
-          <span
-            itemprop="address"
-            itemscope=""
-            itemtype="http://schema.org/PostalAddress"
-          >
-            <span itemprop="streetAddress">215 W O St</span>,
-            <span itemprop="addressLocality">Russellville</span>,
+      <!-- Position #2 -->
+      <div itemscope="" itemtype="http://schema.org/Organization">
+        <p class="time">March 2025 - June 2026</p>
+        <h3><span itemprop="jobTitle">Dinner Supervisor</span></h3>
+        <h4>
+          <span itemprop="name">The Root Cafe</span> -
+          <span itemprop="url"><a href="https://www.therootcafe.com/">https://www.therootcafe.com/</a></span><br />
+          <span itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+            <span itemprop="streetAddress">1500 S Main St</span>
+            <span itemprop="addressLocality">Little Rock</span>,
             <span itemprop="addressRegion">AR</span>
-            <span itemprop="postalCode">72801</span>
-            <span itemprop="addressCountry">U.S.A.</span>
+            <span itemprop="postalCode">72202</span>
           </span>
-        </div>
-
-        <h2>Course Descriptions - Web Design and Development Degree</h2>
-
-        <strong>IFSC 1105 - First Year Experience for Computing Majors</strong>
-        <p class="shift">
-          This course builds a foundation for first-year and transfer students
-          interested in the majors and options offered in computer science and
-          information science. The student’s interests may be in software
-          development, web design, cybersecurity, e- commerce, machine learning,
-          data science, Virtual/Augmented Reality, or any of the other lucrative
-          sub- disciplines of the computing sciences. This course also
-          introduces available resources and develops personal skills essential
-          to life-long success through learning experiences and academic
-          development both inside and outside of the classroom. Class sessions
-          and assignments will foster problem-solving, team building,
-          communication, and ethical and professional conduct. A
-          service-learning project is required.
-        </p>
-
-        <strong>IFSC 1310 - Web Technologies (HTML/CSS/Javascript)</strong>
-        <p class="shift">
-          This course is an introduction to client-side technologies and
-          standards-based web development. The course will cover the critical
-          components of any website. Core components include Structure, Content,
-          Presentation, and Behavior with particular attention paid to the
-          design of a website.
-        </p>
-
-        <strong>ARST 1310 - Basic Drawing</strong>
-        <p class="shift">
-          A drawing course with a focus on building foundational technical
-          skills and thought processes associated with the practice of drawing.
-          Emphasis is placed on drawing from observation. Topics to be covered
-          include line, value, the representation of light on form, mark-making,
-          composition, and perspective.
-        </p>
-
-        <strong>ARST 1315 - Two-Dimensional Design</strong>
-        <p class="shift">
-          Introduction to concepts of design in visual art. Emphasis on
-          two-dimensional forms. Recommended for non-art majors who want to take
-          some studio art courses.
-        </p>
-
-        <strong>ARST 2318 - Computer Applications in Art</strong>
-        <p class="shift">
-          Problems in design utilizing computer technologies for the visual
-          artist with an emphasis on proficiency in computer applications,
-          design and computer-aided imagery.
-        </p>
-
-        <strong>MCOM 2300 - Introduction to Media Production</strong>
-        <p class="shift">
-          Required in Media Design and Production sequence. Fundamentals of
-          audio control-room procedures, audio recording and editing, single
-          camera field production, and video editing. Emphasis on proper use and
-          handling of equipment. Minimal exposure to video study practices.
-        </p>
-
-        <strong>RHET 3326 - Technical Writing</strong>
-        <p class="shift">
-          Intensive instruction in the theory and practice of technical
-          communication. Emphasis on understanding audience, establishing a
-          clear purpose, using technology, acquiring a sense of the profession,
-          and developing strategies for successfully producing individual and
-          collaborative documents. Practice writing genres such as reports,
-          instructions, descriptions, specifications, and proposals.
-        </p>
-
-        <strong
-          >ITEC 3610 - Intro to Information Technology &amp; Application</strong
-        >
-        <p class="shift">
-          The first semester of the Information Technology program contains
-          instruction covering technical, business and soft skills. Upon
-          successful completion students will demonstrate mastery in the
-          following topics: Information Literacy / Discovery skills, Advanced
-          techniques for leveraging search engine functionality, Working with
-          cloud-based apps (Google Docs / Virtual Machines / Using VPNs),
-          Web-based publishing using WordPress and Wiki’s , Advanced topics in
-          Desktop publishing (Word/Powerpoint power user tips and tricks),
-          Advanced MS Excel / Google Spreadsheets, Introduction to programing
-          fundamentals (Visual Basic 38; JavaScript), Introduction to core web
-          technologies (HTML5 / CSS / Javascript), Search Engine Optimization
-          (SEO), Social Media Management, Entrepreneurship, and Interpersonal
-          Communication skills.
-        </p>
-
-        <strong
-          >ITEC 3650 - Guided Application in IT &amp; Industry Process</strong
-        >
-        <p class="shift">
-          The second semester of the program will continue to build on concepts
-          and skills acquired in the previous semester with a focus on advanced
-          problem solving techniques and team project work. The course will
-          cover advanced topics in web design and development including HTML5
-          API’s (geolocation, audio, video, data-schema), CSS3 media queries and
-          animation, google analytics, usability testing, designing for mobile
-          devices and an introduction to server-side technologies. Additional
-          topics include relational database concepts using MS Access and MySql,
-          project management, proposal writing, interviewing clients,
-          collaborative problem solving, team-based communication skills, and
-          conflict resolution. The semester culminates with an applied project
-          with real-world clients.
-        </p>
-
-        <strong>MCOM 3310 - Introduction to Web Principles and Design</strong>
-        <p class="shift">
-          This course will introduce students to web design and development from
-          the mass-communication perspective. It will serve as an introduction
-          to the World Wide Web, and basic web design techniques. The course
-          concentrates on history, social implications, navigation, authoring,
-          and basic validation and submission of information across the
-          Internet. In addition to theoretical and analytical foundations, the
-          primary technologies employed are HTML 4.x; SHTML; Cascading Style
-          Sheets; File Transfer Protocol; and Document Object Modeling.
-        </p>
-
-        <strong>MCOM 3390 - Non-Linear Editing I</strong>
-        <p class="shift">
-          The basics of non-linear editing and use of Adobe Premier software.
-        </p>
-
-        <strong>ARST 3340 - Intro to Graphic Design</strong>
-        <p class="shift">
-          Instruction in the aesthetic, creative, and technical aspects of
-          graphic design. Focus is given to the application of the elements of
-          art and the principles of design to graphic design solutions, as well
-          as effective use of typography.
-        </p>
-
-        <strong>ARST 3341 - Typography</strong>
-        <p class="shift">
-          An exploration of the art and practice of type as a tool for visual
-          communication; this course covers the history of typography, type
-          anatomy, terminology, and technical handling. Critical thinking and
-          problem solving skills will be encouraged with the practical
-          application of design principles.
-        </p>
-
-        <strong>IFSC 3342 - Mobile Web Design</strong>
-        <p class="shift">
-          This course will take an in-depth look at modem web technologies used
-          in the creation of standards-based websites for use on desktop and
-          mobile devices. We will evaluate and test many approaches in an effort
-          to establish maintainable workflows and create highly usable sites
-          using a “Mobile First” design philosophy. In addition, this course
-          will explore various tools for testing, versioning and distributing
-          project assets.
-        </p>
-
-        <strong>MCOM 4340 - Digital Graphics and Animation</strong>
-        <p class="shift">
-          This course is designed to encompass a basic understanding of design
-          elements of Adobe Photoshop and After Effects. Students will be
-          exposed to a variety of photographic challenges geared toward creative
-          problem solving and real-life experience in video production
-          presentation.
-        </p>
-
-        <strong>ARST 4348 - Web Design</strong>
-        <p class="shift">
-          oncentration on the wire framing and design of web site prototypes
-          along with development, implementation, and updating of web sites
-          utilizing compliant HTML and CSS code. Lectures, in-class
-          demonstrations, research, readings, and coursework educated the
-          students in a variety of structural and navigational approaches.
-          Emphasis is placed on site structure, interface design, design
-          aesthetics, and usability along with the use of industry-standard
-          computer applications.
-        </p>
-
-        <strong>MCOM 4385 - Advanced Web (CMS / Dreamweaver)</strong>
-        <p class="shift">
-          This course will serve as part two in a sequence of courses dealing
-          with mass communication and the World Wide Web. A specific
-          concentration in server communication and publishing corporate web
-          pages, as well as using basic programming logic combined with HTML.
-        </p>
-
-        <strong>RHET 4371 - Writing on the Web</strong>
-        <p class="shift">
-          Ability to compose effective technical writing and/or computer
-          competency. Introduction to basic web design and construction; course
-          emphasizes audience(s), purpose(s), and accessibility issues such as
-          web site navigation, multiple browsers, and ADA compliance. Dual
-          listed in the Graduate Catalog as RHET 5371.
-        </p>
-
-        <strong>RHET 4305 - Document Design</strong>
-        <p class="shift">
-          Study and practice of the use of visual elements in technical
-          communication. Emphasis on typography, page layout, data displays,
-          pictorial communication, and usability testing for both print and
-          online documents. Dual listed in the Graduate Catalog as RHET 5305.
-        </p>
-
-        <strong>RHET 4372 - Usability Testing and Design</strong>
-        <p class="shift">
-          An introduction to principles of user experience (UX) design,
-          usability, and usability testing in the context of new media. Topics
-          covered include interaction design, audience and requirements
-          analysis, prototyping, document aesthetics, and usability testing
-          procedures. Dual listed in the Graduate Catalog as RHET 5372.
-        </p>
-
-        <strong>ITEC 4610 - Project Development and Portfolio Defense</strong>
-        <p class="shift">
-          The three components are intertwined this semester. Under the
-          direction of an IT Minor Capstone Coordinator, student teams will work
-          with a private sector client to develop a quality IT solution to
-          address organizational needs. These projects typically have both a web
-          and database component requiring students to apply skills acquired in
-          previous semesters. This is accomplished in two phases. The first is
-          Project Planning and Portfolio Development, and includes problem
-          identification, needs assessment, and project planning. The second
-          phase, Project Completion and Portfolio Development, includes design,
-          testing, verification, and customer satisfaction. In addition to the
-          capstone project, students will create a web-based portfolio
-          showcasing skills acquired during the project.
-        </p>
-
-        <!-- End Education Section -->
-      </div>
-
-      <!-- Begin Resume Section -->
-      <div id="Resume" class="tabcontent" style="display: none">
-        <h2>Resume</h2>
-        <p>
-          You are welcome to download my resume in either
-          <a href="content/resume/Ryan's resume - General.docx">Microsoft Word</a> or
-          <a href="content/resume/Ryan's resume - General.pdf">PDF</a> format.
-        </p>
-        <h2>Career Summary</h2>
-        <p>
-          Employee with 9 years of experience in the food industry who brings enthusiasm, dedication, and a strong work ethic. Understands how to communicate effectively. Completes work while prioritizing efficiency and safety. Works well with others and likes to develop good employee relations.
-        </p>
-        <h2>Experience</h2>
-        <!-- Position #1 -->
-        <div itemscope="" itemtype="http://schema.org/Organization">
-          <h3><span itemprop="jobTitle">Line Cook</span></h3>
-          <h4>
-            <span itemprop="name">Rex’s Restaurant</span> -
-            <span itemprop="url"
-              ><a href="https://rexsrestaurant.com/">https://rexsrestaurant.com/</a></span
-            ><br />
-            <span
-              itemprop="address"
-              itemscope=""
-              itemtype="http://schema.org/PostalAddress"
-            >
-              <span itemprop="streetAddress">1501 Main Street</span>
-              <span itemprop="addressLocality">Little Rock</span>,
-              <span itemprop="addressRegion">AR</span>
-              <span itemprop="postalCode">72202</span>
-            </span>
-          </h4>
-          <p class="time">June 2026 - Present</p>
-          <p></p>
-          <p itemprop="description">
-            Performs line work for dinner and brunch services on all stations including garmo, broil, fry, grill, and wok (saute). Maintains cleanliness of restaurant. Working to perfect consistency, timing, and plating of dishes.  Follows leadership of Chef Trevor, Chef Miles, & Sous Chef Erica.
-          </p>
-        </div>
-        <hr />
-
-        <!-- Position #2 -->
-        <div itemscope="" itemtype="http://schema.org/Organization">
-          <h3><span itemprop="jobTitle">Dinner Supervisor</span></h3>
-          <h4>
-            <span itemprop="name">The Root Cafe</span> -
-            <span itemprop="url"
-              ><a href="https://www.therootcafe.com/">https://www.therootcafe.com/</a></span
-            ><br />
-            <span
-              itemprop="address"
-              itemscope=""
-              itemtype="http://schema.org/PostalAddress"
-            >
-              <span itemprop="streetAddress">1500 S Main St</span>
-              <span itemprop="addressLocality">Little Rock</span>,
-              <span itemprop="addressRegion">AR</span>
-              <span itemprop="postalCode">72202</span>
-            </span>
-          </h4>
-          <p class="time">March 2025 - June 2026</p>
-          <p></p>
-          <p itemprop="description">
-            Led a team of 4 people in daily prep & line work. Oversaw the quality of food served. Maintained cleanliness and efficiency of the restaurant. Performed opening and closing duties regularly including inventory management, schedule maintenance, and safety checks. Followed leadership of Chef Jon Arrington.
-          </p>
-        </div>
-        <hr />
-
-        <!-- Position #3 -->
-        <div itemscope="" itemtype="http://schema.org/Organization">
-          <h3>
-            <span itemprop="jobTitle">Shift Manage</span>
-          </h3>
-          <h4>
-            <span itemprop="name"
-              >Arby's</span
-            >
-            -
-            <span itemprop="url"
-              ><a href="https://www.arbys.com/">https://www.arbys.com</a></span
-            ><br />
-            <span
-              itemprop="address"
-              itemscope=""
-              itemtype="http://schema.org/PostalAddress"
-            >
-              <span itemprop="streetAddress">7460 W Sunset Ave</span>
-              <span itemprop="addressLocality">Springdale</span>,
-              <span itemprop="addressRegion">AR</span>
-              <span itemprop="postalCode">72762</span>
-            </span>
-          </h4>
-          <p class="time">June 2022 – March 2025</p>
-          <p></p>
-          <p itemprop="description">
-            Performed daily prep work, line work, and dishwashing; completed daily paperwork consisting of temp checks, quality control, and inventory count; managed a crew of 3-6 people; opened and closed the store thoroughly; maintained good customer relations; focused on the happiness of the crew, quality of the food, and speed of service.
-          </p>
-        </div>
-        <hr />
-      </div>
-
-      <div id="CoverLetter" class="tabcontent" style="display: none">
-        <h2>Letter of Introduction</h2>
-        <p>Dear Hiring Manager,</p>
-        <p>
-          I am seeking a position within your company. At your convenience, I'd
-          appreciate the opportunity to discuss opportunities and my candidacy
-          with you. You can find my resume attached.
-        </p>
-        <p>
-          In my 9 years experience in the service industry, I
-          have acquired the skills necessary to work well in a team resulting in
-          an increase in job efficiency, client satisfaction, and tean coordination. I have also worked as a manager at multiple jobs resulting in higher standards and better team cohesion.
-        </p>
-
-        <ul>
-          <li class="listmargin">
-            I have 3 years worth of experience in software development in a school environments. As a student, I have designed web pages for several courses including a mock site for The Root Cafe, a mobile-responsive site for my mother's wreath-making hobby, and a real site for a real client: The Little Red River Foundation. These projects
-            included the full software development cycle, including software/ analysis and design, software development, and system testing procedures. The real client project was completed with a group including 3 other students; this provided a group scenario that allowed for many learning opportunities that would apply to the field.
-          </li>
-          <li class="listmargin">
-            I am current in software development and network skills and am
-            proficient in Visual Studio 2008, Word, Adobe Software, Excel, JavaScript, PHP, and HTML5/CSS.
-          </li>
-          <li class="listmargin">
-            I have completed an A.S. in General Education and am working toward a B.A. in Web Design & Development.
-            I currently work as a line cook at Rex's Restaurant in Little Rock. I am looking to leave the service industry with the skills I have culminated and utilize them in the web field.
-          </li>
-        </ul>
-        <p>
-          I believe that I have the broad range of experience, skills, IT
-          knowledge, personal commitment, and professional track record to
-          manage projects and develop websites to help you meet your goals. I
-          would appreciate the opportunity to discuss with you how I can assist
-          your company. Feel free to contact me anytime at (501) 773-6047. I
-          will be available at your convenience.
-        </p>
-        <p>Thank you for your consideration,</p>
-        <p>
-          Ryan Snyder<br />
-          322 W Daisy L Gatson Bates Dr.<br />
-          Little Rock, Arkansas 72202<br />
-          (501) 773-6047<br />
-          rsnyder1798@att.net<br />
+        </h4>
+        <p itemprop="description">
+          Led a team of 4 people in daily prep & line work. Oversaw the quality of food served. Maintained cleanliness
+          and efficiency of the restaurant. Performed opening and closing duties regularly including inventory
+          management, schedule maintenance, and safety checks. Followed leadership of Chef Jon Arrington.
         </p>
       </div>
+      <hr />
 
-      <div id="Contact" class="tabcontent" style="display: none">
-        <h2>Contact Me</h2>
-        <ul>
-          <li>Phone: (501) 773-6047</li>
-          <li>
-            Email: <a href="mailto:rsnyder1798@att.net">rsnyder1798@att.net</a>
-          </li>
-          <li>Address: 322 W Daisy L Gatson Bates Dr., Little Rock, AR 72202</li>
-          <li>
-            LinkedIn: <a href="https://www.linkedin.com/in/ryan-m-snyder/">https://www.linkedin.com/in/ryan-m-snyder</a>
-          </li>
-        </ul>
-      </div>
-
-      <div id="WebProject" class="tabcontent" style="display: none">
-        <a href="https://rmsnyderualr.github.io/it-indigo/microsite/index.html" target="_blank"><h2>Microsite - Staff Meal Project</h2></a>
-        <p>
-          <a href="https://rmsnyderualr.github.io/it-indigo/microsite/index.html" target="_blank"
-            ><img
-              class="img-style-1"
-              src="assets/img/Microsite.png" /></a
-          >This web project is a hand-coded 3 page microsite that served as a personal application used during my tenure at The Root Cafe. The site shows my knowledge of HTML, CSS, and JS while also showing off the design skills I learned in my studies. The source of the content for this assignment is something I am passionate about which made it inspiring and enjoyable to design.
-        </p>
-        <br />
-        <br />
-        <br />
-        <a href="https://rmsnyderualr.github.io/ifsc-34203/final-project/index.html" target="_blank"><h2>Mobile Web - Wreath Store</h2></a>
-        <p>
-          <a href="https://rmsnyderualr.github.io/ifsc-34203/final-project/index.html" target="_blank"
-            ><img
-              class="img-style-1"
-              src="assets/img/Mobile Web.png" /></a
-          >This final project for the Mobile Web course is a site designed to showcase the mesh wreaths that my mother has made since she picked up the hobby during Covid. She sells them as well as makes custom designs for people in the local area through Facebook Marketplace. This site's intention was to move away from Marketplace as well as give people a gallery to look at her stock. It was designed using a mobile-first approach making it responsive and accesible.  
+      <!-- Position #3 -->
+      <div itemscope="" itemtype="http://schema.org/Organization">
+        
+        <h3>
+          <span itemprop="jobTitle">Shift Manager</span>
+        </h3>
+        <h4>
+          <span itemprop="name">Arby's</span>
+          -
+          <span itemprop="url"><a href="https://www.arbys.com/">https://www.arbys.com</a></span><br />
+          <span itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+            <span itemprop="streetAddress">7460 W Sunset Ave</span>
+            <span itemprop="addressLocality">Springdale</span>,
+            <span itemprop="addressRegion">AR</span>
+            <span itemprop="postalCode">72762</span>
+          </span>
+        </h4>
+        <p itemprop="description">
+          Performed daily prep work, line work, and dishwashing; completed daily paperwork consisting of temp checks,
+          quality control, and inventory count; managed a crew of 3-6 people; opened and closed the store thoroughly;
+          maintained good customer relations; focused on the happiness of the crew, quality of the food, and speed of
+          service.
         </p>
       </div>
-
-      <div id="Database" class="tabcontent" style="display: none">
-        <a href="https://docs.google.com/spreadsheets/d/1zGLd0OtBXg26wxzjcbDFpelBZLGLTf_e62lpJ94p1a8/edit?usp=sharing" target="_blank"><h2>Advanced Analysis</h2></a>
-        <a href="https://docs.google.com/spreadsheets/d/1zGLd0OtBXg26wxzjcbDFpelBZLGLTf_e62lpJ94p1a8/edit?usp=sharing"
-            target="_blank"
-            ><img
-              class="img-style-1"
-              src="assets/img/Advanced Analysis.png" /></a>
-          This database assignment created a report with a corresponding graph based on given data of sales, orders, product info, and customer info of a company utilizing the spreadsheet skills taught by Professor Bruce Bauer.
-        </p>
-        <br />
-        <br />
-        <br />
-        <br />
-        <a href="https://docs.google.com/spreadsheets/d/1p_PyUSoiUAMep1-UZdvXLC3mQQ5H0h2Xmhrerxei8II/edit?usp=sharing"
-            target="_blank"><h2>Music Sales</h2></a>
-        <p>
-          <a
-            href="https://docs.google.com/spreadsheets/d/1p_PyUSoiUAMep1-UZdvXLC3mQQ5H0h2Xmhrerxei8II/edit?usp=sharing"
-            target="_blank"
-            ><img
-              class="img-style-1"
-              src="assets/img/Music Sales.png" /></a>
-              This database assignment created a report with a corresponding graph based on given data of music sales and organized it by genre. This was also made utilizing the skills taught by Professor Bruce Bauer.
-        </p>
-      </div>
-
-      <div id="Programming" class="tabcontent" style="display: none">
-        <a href="https://rmsnyderualr.github.io/it-indigo/unitsconversion/index.html" target="_blank"><h2>Unit Converter (Ajax)</h2></a>
-        <p>
-          <a href="https://rmsnyderualr.github.io/it-indigo/unitsconversion/index.html" target="_blank"
-            ><img
-              class="img-style-1"
-              src="assets/img/Unit Converter.png" /></a>
-              This programming assignment utilized web forms and jquery to create a converter of several common units.
-        </p>
-        <br />
-        <br />
-        <br />
-        <br />
-        <a href="https://rmsnyderualr.github.io/it-indigo/currency-value-history/index.html" target="_blank"><h2>Currency Value History</h2></a>
-        <p>
-          <a href="https://rmsnyderualr.github.io/it-indigo/currency-value-history/index.html" target="_blank"
-            ><img
-              class="img-style-1"
-              src="assets/img/Currency Value History.png" /></a>
-          This programming assignment utilized web forms and jquery to show a chart that depicts the history of the exchange rate of 2 currencies between 2 selected dates.
-        </p>
-      </div>
-
-      <div id="Capstone" class="tabcontent" style="display: none">
-        <a href="https://lrrf.org/" target="_blank"><h2>Capstone Project - Little Red River Foundation</h2></a>
-        <p>
-          <a href="https://lrrf.org/" target="_blank"
-            ><img
-              class="img-style-1"
-              src="assets/img/LRRF.png" /></a
-          >This final project for the IT 3-semester course was developed for a non-profit organization, the Little Red River Foundation. The organization needed a revamp of their Squarespace website, thorough utilization of the CRM (customer relation management) tool known as Bloomerang, and a content plan for their social media. This project was completed in a group with 3 classmates. I served as a designer and developer of the site. I completed this assignment with a thorough understanding of Squarespace and Bloomerang, some insight into client relations, and a taste of the ups and downs of working in a group setting.
-        </p>
-        <br />
-      </div>
+      <hr />
     </div>
-    <script src="assets/js/script.js"></script>
-  </body>
+
+    <div id="CoverLetter" class="tabcontent" style="display: none">
+      <h2>Letter of Introduction</h2>
+      <p>Dear Hiring Manager,</p>
+      <p>
+        I am seeking a position within your company. At your convenience, I'd
+        appreciate the opportunity to discuss opportunities and my candidacy
+        with you. You can find my resume attached.
+      </p>
+      <p>
+        In my 9 years experience in the service industry, I
+        have acquired the skills necessary to work well in a team resulting in
+        an increase in job efficiency, client satisfaction, and tean coordination. I have also worked as a manager at
+        multiple jobs resulting in higher standards and better team cohesion.
+      </p>
+
+      <ul>
+        <li class="listmargin">
+          I have 3 years worth of experience in software development in a school environments. As a student, I have
+          designed web pages for several courses including a mock site for The Root Cafe, a mobile-responsive site for
+          my mother's wreath-making hobby, and a real site for a real client: The Little Red River Foundation. These
+          projects
+          included the full software development cycle, including software/ analysis and design, software development,
+          and system testing procedures. The real client project was completed with a group including 3 other students;
+          this provided a group scenario that allowed for many learning opportunities that would apply to the field.
+        </li>
+        <li class="listmargin">
+          I am current in software development and network skills and am
+          proficient in Visual Studio 2008, Word, Adobe Software, Excel, JavaScript, PHP, and HTML5/CSS.
+        </li>
+        <li class="listmargin">
+          I have completed an A.S. in General Education and am working toward a B.A. in Web Design & Development.
+          I currently work as a line cook at Rex's Restaurant in Little Rock. I am looking to leave the service industry
+          with the skills I have culminated and utilize them in the web field.
+        </li>
+      </ul>
+      <p>
+        I believe that I have the broad range of experience, skills, IT
+        knowledge, personal commitment, and professional track record to
+        manage projects and develop websites to help you meet your goals. I
+        would appreciate the opportunity to discuss with you how I can assist
+        your company. Feel free to contact me anytime at (501) 773-6047. I
+        will be available at your convenience.
+      </p>
+      <p>Thank you for your consideration,</p>
+      <p>
+        Ryan Snyder<br />
+        322 W Daisy L Gatson Bates Dr.<br />
+        Little Rock, Arkansas 72202<br />
+        (501) 773-6047<br />
+        rsnyder1798@att.net<br />
+      </p>
+    </div>
+
+    <div id="Contact" class="tabcontent" style="display: none">
+      <h2>Contact Me</h2>
+      <ul>
+        <li>Phone: (501) 773-6047</li>
+        <li>
+          Email: <a href="mailto:rsnyder1798@att.net">rsnyder1798@att.net</a>
+        </li>
+        <li>Address: 322 W Daisy L Gatson Bates Dr., Little Rock, AR 72202</li>
+        <li>
+          LinkedIn: <a href="https://www.linkedin.com/in/ryan-m-snyder/">https://www.linkedin.com/in/ryan-m-snyder</a>
+        </li>
+      </ul>
+    </div>
+
+    <div id="WebProject" class="tabcontent" style="display: none">
+      <a href="https://rmsnyderualr.github.io/it-indigo/microsite/index.html" target="_blank">
+        <h2>Microsite - Staff Meal Project</h2>
+      </a>
+      <p>
+        <a href="https://rmsnyderualr.github.io/it-indigo/microsite/index.html" target="_blank"><img class="img-style-1"
+            src="assets/img/Microsite.png" /></a>This web project is a hand-coded 3 page microsite that served as a
+        personal application used during my tenure at The Root Cafe. The site shows my knowledge of HTML, CSS, and JS
+        while also showing off the design skills I learned in my studies. The source of the content for this assignment
+        is something I am passionate about which made it inspiring and enjoyable to design.
+      </p>
+      <br />
+      <br />
+      <a href="https://rmsnyderualr.github.io/ifsc-34203/final-project/index.html" target="_blank">
+        <h2>Mobile Web - Wreath Store</h2>
+      </a>
+      <p>
+        <a href="https://rmsnyderualr.github.io/ifsc-34203/final-project/index.html" target="_blank"><img
+            class="img-style-1" src="assets/img/Mobile Web.png" /></a>This final project for the Mobile Web course is a
+        site designed to showcase the mesh wreaths that my mother has made since she picked up the hobby during Covid.
+        She sells them as well as makes custom designs for people in the local area through Facebook Marketplace. This
+        site's intention was to move away from Marketplace as well as give people a gallery to look at her stock. It was
+        designed using a mobile-first approach making it responsive and accesible.
+      </p>
+    </div>
+
+    <div id="Database" class="tabcontent" style="display: none">
+      <a href="https://docs.google.com/spreadsheets/d/1zGLd0OtBXg26wxzjcbDFpelBZLGLTf_e62lpJ94p1a8/edit?usp=sharing"
+        target="_blank">
+        <h2>Advanced Analysis</h2>
+      </a>
+      <a href="https://docs.google.com/spreadsheets/d/1zGLd0OtBXg26wxzjcbDFpelBZLGLTf_e62lpJ94p1a8/edit?usp=sharing"
+        target="_blank"><img class="img-style-1" src="assets/img/Advanced Analysis.png" /></a>
+      This database assignment created a report with a corresponding graph based on given data of sales, orders, product
+      info, and customer info of a company utilizing the spreadsheet skills taught by Professor Bruce Bauer.
+      </p>
+      <br />
+      <br />
+      <a href="https://docs.google.com/spreadsheets/d/1p_PyUSoiUAMep1-UZdvXLC3mQQ5H0h2Xmhrerxei8II/edit?usp=sharing"
+        target="_blank">
+        <h2>Music Sales</h2>
+      </a>
+      <p>
+        <a href="https://docs.google.com/spreadsheets/d/1p_PyUSoiUAMep1-UZdvXLC3mQQ5H0h2Xmhrerxei8II/edit?usp=sharing"
+          target="_blank"><img class="img-style-1" src="assets/img/Music Sales.png" /></a>
+        This database assignment created a report with a corresponding graph based on given data of music sales and
+        organized it by genre. This was also made utilizing the skills taught by Professor Bruce Bauer.
+      </p>
+    </div>
+
+    <div id="Programming" class="tabcontent" style="display: none">
+      <a href="https://rmsnyderualr.github.io/it-indigo/unitsconversion/index.html" target="_blank">
+        <h2>Unit Converter (Ajax)</h2>
+      </a>
+      <p>
+        <a href="https://rmsnyderualr.github.io/it-indigo/unitsconversion/index.html" target="_blank"><img
+            class="img-style-1" src="assets/img/Unit Converter.png" /></a>
+        This programming assignment utilized web forms and jquery to create a converter of several common units.
+      </p>
+      <br />
+      <br />
+      <br />
+      <br />
+      <a href="https://rmsnyderualr.github.io/it-indigo/currency-value-history/index.html" target="_blank">
+        <h2>Currency Value History</h2>
+      </a>
+      <p>
+        <a href="https://rmsnyderualr.github.io/it-indigo/currency-value-history/index.html" target="_blank"><img
+            class="img-style-1" src="assets/img/Currency Value History.png" /></a>
+        This programming assignment utilized web forms and jquery to show a chart that depicts the history of the
+        exchange rate of 2 currencies between 2 selected dates.
+      </p>
+    </div>
+
+    <div id="Capstone" class="tabcontent" style="display: none">
+      <a href="https://lrrf.org/" target="_blank">
+        <h2>Capstone Project - Little Red River Foundation</h2>
+      </a>
+      <p>
+        <a href="https://lrrf.org/" target="_blank"><img class="img-style-1" src="assets/img/LRRF.png" /></a>This final
+        project for the IT 3-semester course was developed for a non-profit organization, the Little Red River
+        Foundation. The organization needed a revamp of their Squarespace website, thorough utilization of the CRM
+        (customer relation management) tool known as Bloomerang, and a content plan for their social media. This project
+        was completed in a group with 3 classmates. I served as a designer and developer of the site. I completed this
+        assignment with a thorough understanding of Squarespace and Bloomerang, some insight into client relations, and
+        a taste of the ups and downs of working in a group setting.
+      </p>
+      <br />
+    </div>
+  </div>
+  <script src="assets/js/script.js"></script>
+</body>
+
 </html>

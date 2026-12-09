@@ -1,8 +1,8 @@
-body {margin:0;font-family:Arial}
+body {margin:0;}
 
 .topnav {
   overflow: hidden;
-  background-color: #333;
+  background-color: #615e5e;
 }
 
 .topnav a {
@@ -16,7 +16,7 @@ body {margin:0;font-family:Arial}
 }
 
 .active {
-  background-color: #04AA6D;
+  background-color: #193799;
   color: white;
 }
 
@@ -59,7 +59,7 @@ body {margin:0;font-family:Arial}
 }
 
 .topnav a:hover, .dropdown:hover .dropbtn {
-  background-color: #555;
+  background-color: #444343;
   color: white;
 }
 
@@ -106,9 +106,20 @@ body {margin:0;font-family:Arial}
 
 
 body {
-	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
-	/*background-color: #666;*/
-	}
+  font-family: "Montserrat", sans-serif;
+  font-size: 14pt;
+	background-color: #e7d2b5;
+  max-width: 70%;
+  margin: auto;
+}
+
+h2{
+  color: #193799;
+}
+
+a{
+  text-decoration: none;
+}
 
 #container {
 	margin-right: 50px;
@@ -118,11 +129,16 @@ body {
 }
 
 p {
-	margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 
 p.shift {
-    margin-left: 30px;
+  margin-left: 30px;
+}
+
+p.time{
+  float: right;
+  font-weight: bold;
 }
 
 .listmargin  {
@@ -132,8 +148,7 @@ p.shift {
 .img-style-1 {
 	float: left;
 	margin-right: 10px;
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 	padding: 5px;
-	border: 1px solid #CCC;
-    max-width: 200px;
+  max-width: 200px;
 }
